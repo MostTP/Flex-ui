@@ -1,11 +1,14 @@
 import { Heart, MapPin, ShieldCheck, Star } from "lucide-react";
+import { Link } from "react-router";
 import type { Listing } from "@/types";
 
 export default function ListingCard({ listing }: { listing: Listing }) {
+  const listingId = listing._id ?? listing.id;
+
   return (
     <div className="min-w-[280px] snap-start md:min-w-0">
-      <a
-        href="#"
+      <Link
+        to={`/listing/${listingId}`}
         className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover"
       >
         <div className="relative aspect-[4/3] overflow-hidden">
@@ -59,7 +62,7 @@ export default function ListingCard({ listing }: { listing: Listing }) {
             Interested
           </div>
         </div>
-      </a>
+      </Link>
     </div>
   );
 }

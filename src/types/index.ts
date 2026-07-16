@@ -10,18 +10,36 @@ export interface Category {
 }
 
 export interface Listing {
-  id: string;
+  _id?: string;
+  id?: string;
   title: string;
-  price: string;
+  price: number | string;
   location: string;
-  seller: string;
-  sellerInitial: string;
-  rating: string;
-  condition: string;
-  conditionDot: string;
-  conditionText: string;
+  seller?: string;
+  sellerInitial?: string;
+  sellerId?: {
+    _id?: string;
+    name?: string;
+    rating?: number;
+    trustScore?: number;
+    totalSales?: number;
+  } | string;
+  rating?: number | string;
+  condition?: string;
+  conditionDot?: string;
+  conditionText?: string;
+  gradient?: string;
   featured?: boolean;
-  gradient: string;
+  category?: string;
+  description?: string;
+  sellerSales?: number;
+  sellerTrust?: number;
+  originalPrice?: number | string;
+  itemId?: string;
+  posted?: string;
+  views?: number;
+  images?: string[];
+  createdAt?: string;
 }
 
 export interface Step {

@@ -86,6 +86,15 @@ export const listings: Listing[] = [
     conditionDot: "bg-blue-500",
     conditionText: "text-blue-700",
     featured: true,
+    category: "Electronics",
+    description:
+      "Infinix Hot 10 with 4GB RAM and 64GB storage. Battery health is excellent. Comes with original charger and box. Minor scratch on the back cover.",
+    sellerSales: 12,
+    sellerTrust: 85,
+    originalPrice: "₦43,000",
+    itemId: "#KSU-2847",
+    posted: "2 days ago",
+    views: 145,
     gradient: "linear-gradient(135deg, #0ea5e9, #38bdf8)",
   },
   {
@@ -99,6 +108,14 @@ export const listings: Listing[] = [
     condition: "Excellent",
     conditionDot: "bg-green-500",
     conditionText: "text-green-700",
+    category: "Textbooks",
+    description:
+      "Well-kept GST 101 textbook for the latest syllabus. Ideal for second semester revision and exam prep.",
+    sellerSales: 8,
+    sellerTrust: 91,
+    itemId: "#KSU-2848",
+    posted: "5 hours ago",
+    views: 68,
     gradient: "linear-gradient(135deg, #22c55e, #16a34a)",
   },
   {
@@ -112,6 +129,14 @@ export const listings: Listing[] = [
     condition: "Good",
     conditionDot: "bg-blue-500",
     conditionText: "text-blue-700",
+    category: "Furniture",
+    description:
+      "Soft foam mattress in good condition. Perfect for a single student room and easy to move around campus.",
+    sellerSales: 15,
+    sellerTrust: 87,
+    itemId: "#KSU-2849",
+    posted: "1 day ago",
+    views: 103,
     gradient: "linear-gradient(135deg, #f97316, #fb923c)",
   },
   {
@@ -126,6 +151,14 @@ export const listings: Listing[] = [
     conditionDot: "bg-blue-500",
     conditionText: "text-blue-700",
     featured: true,
+    category: "Electronics",
+    description:
+      "HP Pavilion laptop with Intel i5 processor and 8GB RAM. Clean body and solid performance for coursework and study apps.",
+    sellerSales: 20,
+    sellerTrust: 88,
+    itemId: "#KSU-2850",
+    posted: "3 days ago",
+    views: 212,
     gradient: "linear-gradient(135deg, #6366f1, #818cf8)",
   },
 ];
